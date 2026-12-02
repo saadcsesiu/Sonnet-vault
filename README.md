@@ -46,5 +46,5 @@ Sonnet Vault is built around strict local privacy:
 ## Developer
 
 - **Organization:** Sonnet Technologies
-- **Founder:** Saad (`Founder | Sonnet`)
+- **Saad* (`Founder | Sonnet`)
 - **GitHub:** [https://github.com/saadcsesiu](https://github.com/saadcsesiu)
