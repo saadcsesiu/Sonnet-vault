@@ -1,0 +1,6 @@
+{
+  "name": "Sonnet Vault",
+  "description": "Offline-first, hardware-encrypted personal document information vault by Sonnet Technologies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

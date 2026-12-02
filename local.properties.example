@@ -1,0 +1,14 @@
+# Copy this file to `local.properties` on your local machine if Android Studio
+# does not generate one automatically. Never commit `local.properties`.
+
+# Path to your local Android SDK installation:
+# macOS:   sdk.dir=/Users/YOUR_USER/Library/Android/sdk
+# Linux:   sdk.dir=/home/YOUR_USER/Android/Sdk
+# Windows: sdk.dir=C\:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+sdk.dir=/path/to/Android/Sdk
+
+# Release signing credentials MUST NOT be placed here or committed to Git.
+# Provide release signing parameters via environment variables when building release artifacts:
+#   KEYSTORE_PATH=/path/to/upload-keystore.jks
+#   STORE_PASSWORD=your_keystore_password
+#   KEY_PASSWORD=your_key_password

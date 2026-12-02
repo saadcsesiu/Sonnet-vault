@@ -1,0 +1,48 @@
+# Gradle & Build Artifacts
+.gradle/
+.kotlin/
+/build/
+/app/build/
+/captures/
+/.build-outputs/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# IDE & Environment Metadata
+*.iml
+/.idea/
+.DS_Store
+/.aistudio/
+*.log
+hs_err_pid*
+
+# Local Machine Configuration (never commit)
+local.properties
+/local.properties
+
+# Secrets & Environment Variables (keep .env.example only)
+.env
+.env.*
+!.env.example
+
+# Keystores, Signing Certificates & Private Keys (never commit)
+debug.keystore
+debug.keystore.base64
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.cer
+keystore.properties
+signing.properties
+
+# Service Credentials
+google-services.json

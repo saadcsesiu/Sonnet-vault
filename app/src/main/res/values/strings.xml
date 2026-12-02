@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Sonnet Vault</string>
+    <string name="brand_company">Sonnet Technologies</string>
+    <string name="brand_tagline">Private Personal Document Vault</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_documents">Documents</string>
+    <string name="nav_settings">Settings</string>
+    <string name="add_document">Add Document</string>
+    <string name="search_documents_hint">Search by title, name, category, or number…</string>
+    <string name="copy_all">Copy All</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="reveal_value">Reveal sensitive value</string>
+    <string name="hide_value">Hide sensitive value</string>
+    <string name="copy_field">Copy field</string>
+    <string name="security_disclaimer">All document information is encrypted on-device with AES-256-GCM using keys protected by the Android Keystore. No system is completely impenetrable—keep your device locked with a strong passcode and maintain your own secure offline backup of original documents.</string>
+</resources>
