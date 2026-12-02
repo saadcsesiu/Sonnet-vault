@@ -43,21 +43,6 @@ Sonnet Vault is built around strict local privacy:
 
 ---
 
-## Local Setup & Building
-
-1. Clone the repository.
-2. Copy `local.properties.example` to `local.properties` and set `sdk.dir` if needed (Android Studio sets this automatically).
-3. Build and run unit/Robolectric tests:
-
-```bash
-gradle :app:assembleDebug
-gradle :app:testDebugUnitTest
-```
-
-For release builds, supply signing credentials strictly via environment variables (`KEYSTORE_PATH`, `STORE_PASSWORD`, `KEY_PASSWORD`)—never commit keystores or passwords to Git.
-
----
-
 ## Developer
 
 - **Organization:** Sonnet Technologies
